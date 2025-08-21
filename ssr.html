@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSR WORLD - Charity Donation Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+   
+</head>
+<body class="min-h-screen">
+    <!-- Header -->
+    <header class="bg-blue-600 text-white py-6">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8e75a2e4-f6b4-41bf-9457-16644eb2dd7e.png" alt="SSR WORLD logo - a heart shape with globe inside in white and blue colors" class="h-12 w-12 rounded-full" />
+                    <h1 class="text-2xl font-bold">SSR WORLD</h1>
+                </div>
+                <nav class="hidden md:block">
+                    <ul class="flex space-x-6">
+                        <li><a href="#about" class="hover:text-blue-200 transition-colors">About</a></li>
+                        <li><a href="#donate" class="hover:text-blue-200 transition-colors">Donate</a></li>
+                        <li><a href="#impact" class="hover:text-blue-200 transition-colors">Our Impact</a></li>
+                        <li><a href="#contact" class="hover:text-blue-200 transition-colors">Contact</a></li>
+                    </ul>
+                </nav>
+                <button class="md:hidden text-white focus:outline-none">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-blue-500 to-blue-700 text-white py-16">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-8 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Together We Can Change Lives</h1>
+                <p class="text-xl mb-6">Every donation to SSR WORLD helps create a better future for those in need.</p>
+                <a href="#donate" class="bg-white text-blue-600 font-semibold px-6 py-3 rounded-full hover:bg-blue-50 transition-colors inline-block">Make a Donation</a>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/35edaa0c-2c36-45ba-9469-730eeef6e3dc.png" alt="Diverse group of smiling children in a classroom with books, representing the impact of SSR WORLD donations" class="rounded-lg shadow-xl" />
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-blue-600">About SSR WORLD</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-blue-50 p-6 rounded-xl donation-card">
+                    <div class="text-blue-500 mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Our Mission</h3>
+                    <p class="text-gray-600">SSR WORLD is dedicated to providing education, healthcare, and support to underprivileged communities worldwide.</p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-xl donation-card">
+                    <div class="text-blue-500 mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" 
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Transparency</h3>
+                    <p class="text-gray-600">We ensure that 90% of every donation goes directly to our programs, with only 10% for administrative costs.</p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-xl donation-card">
+                    <div class="text-blue-500 mb-4">
+                     
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Our Impact</h3>
+                    <p class="text-gray-600">Last year, we supported over 50,000 people across 15 cities through our various programs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Form Section -->
+    <section id="donate" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-blue-600">Make a Donation</h2>
+            <div class="max-w-2xl mx-auto bg-white rounded-xl shadow-md overflow-hidden donation-card">
+                <div class="p-6">
+                    <div class="mb-6">
+                        <label for="amount" class="block text-gray-700 font-medium mb-2">Donation Amount ($)</label>
+                        <div class="grid grid-cols-4 gap-2">
+                            <button class="amount-btn py-2 px-4 bg-blue-100 text-blue-600 rounded hover:bg-blue-200 transition-colors" data-amount="10">$10</button>
+                            <button class="amount-btn py-2 px-4 bg-blue-100 text-blue-600 rounded hover:bg-blue-200 transition-colors" data-amount="25">$25</button>
+                            <button class="amount-btn py-2 px-4 bg-blue-100 text-blue-600 rounded hover:bg-blue-200 transition-colors" data-amount="50">$50</button>
+                            <button class="amount-btn py-2 px-4 bg-blue-100 text-blue-600 rounded hover:bg-blue-200 transition-colors" data-amount="100">$100</button>
+                        </div>
+                        <div class="mt-4">
+                            <input type="number" id="custom-amount" class="w-full p-3 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Custom amount">
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="name" class="block text-gray-700 font-medium mb-2">Full Name</label>
+                        <input type="text" id="name" class="w-full p-3 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="John Doe">
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="email" class="block text-gray-700 font-medium mb-2">Email Address</label>
+                        <input type="email" id="email" class="w-full p-3 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="john@example.com">
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="payment-method" class="block text-gray-700 font-medium mb-2">Payment Method</label>
+                        <select id="payment-method" class="w-full p-3 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            <option value="credit">Credit Card</option>
+                            <option value="paypal">PayPal</option>
+                            <option value="bank">Bank Transfer</option>
+                        </select>
+                    </div>
+        <button id="donate-btn" class="w-full bg-gradient-to-r from-blue-500 to-blue-700 text-white font-bold py-4 rounded-xl shadow-lg hover:from-blue-600 hover:to-blue-800 transform hover:-translate-y-1 hover:shadow-xl transition-all text-xl flex items-center justify-center gap-2">
+           
+            Donate Now
+        </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Transactions Section -->
+    <section id="transactions" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-blue-600">Recent Donations</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="overflow-x-auto">
+                    <table class="min-w-full bg-white rounded-lg overflow-hidden">
+                        <thead class="bg-gray-100">
+                            <tr>
+                                <th class="py-3 px-4 text-left">Date</th>
+                                <th class="py-3 px-4 text-left">Name</th>
+                                <th class="py-3 px-4 text-left">Amount</th>
+                                <th class="py-3 px-4 text-left">Payment Method</th>
+                            </tr>
+                        </thead>
+                        <tbody id="transaction-list" class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="py-3 px-4">06/15/2023</td>
+                                <td class="py-3 px-4">Michael S.</td>
+                                <td class="py-3 px-4 font-medium text-green-600">$50.00</td>
+                                <td class="py-3 px-4">Credit Card</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4">06/12/2023</td>
+                                <td class="py-3 px-4">Sarah J.</td>
+                                <td class="py-3 px-4 font-medium text-green-600">$100.00</td>
+                                <td class="py-3 px-4">PayPal</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4">06/08/2023</td>
+                                <td class="py-3 px-4">James P.</td>
+                                <td class="py-3 px-4 font-medium text-green-600">$25.00</td>
+                                <td class="py-3 px-4">Bank Transfer</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Thank You Section (Initially Hidden) -->
+    <section id="thank-you" class="py-16 bg-green-50 hidden thank-you-animation">
+        <div class="container mx-auto px-4">
+            <div class="max-w-2xl mx-auto text-center">
+                <div class="mb-6 text-green-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                    </svg>
+                </div>
+                <h2 class="text-3xl font-bold mb-4 text-green-700">THANK YOU FOR YOUR DONATION!</h2>
+                <p class="text-xl text-gray-600 mb-6">Your generous contribution will make a real difference in the lives of those we serve.</p>
+               
+
+
+
+        
